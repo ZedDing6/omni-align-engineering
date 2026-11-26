@@ -1,0 +1,2 @@
+{"messages": [{"role": "user", "content": "What is 2 + 2?"}, {"role": "assistant", "content": "4."}]}
+{"messages": [{"role": "user", "content": "What does multimodal alignment connect?"}, {"role": "assistant", "content": "It connects representations from different modalities, such as images, audio and text."}]}

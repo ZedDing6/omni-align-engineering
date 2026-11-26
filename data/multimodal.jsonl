@@ -1,0 +1,6 @@
+{"messages": [{"role": "user", "content": [{"type": "text", "text": "What is 2 + 2?"}]}, {"role": "assistant", "content": "4."}]}
+{"messages": [{"role": "user", "content": [{"type": "image", "path": "red.png"}, {"type": "text", "text": "What color is this?"}]}, {"role": "assistant", "content": "Red."}]}
+{"messages": [{"role": "user", "content": [{"type": "audio", "path": "tone.wav"}, {"type": "text", "text": "Describe the sound."}]}, {"role": "assistant", "content": "A steady tone."}]}
+{"messages": [{"role": "user", "content": [{"type": "video", "path": "video.npy", "fps": 2}, {"type": "text", "text": "Describe the video."}]}, {"role": "assistant", "content": "A red image brightens."}]}
+{"messages": [{"role": "user", "content": [{"type": "image", "path": "red.png"}, {"type": "audio", "path": "tone.wav"}, {"type": "text", "text": "Describe the picture and sound."}]}, {"role": "assistant", "content": "A red image and a steady tone."}]}
+{"messages": [{"role": "user", "content": "Perform TTS for hello."}, {"role": "assistant", "content": [{"type": "text", "text": "<|audio_start|>"}, {"type": "audio_out", "path": "speech-target.wav"}]}]}

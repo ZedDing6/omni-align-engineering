@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "omni-align-engineering"
+version = "0.1.0"
+description = "LFM3-Omni training with Transformers Trainer, PEFT and TRL"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.11", "torchvision", "transformers==5.20.2", "accelerate>=1.12",
+    "peft==0.22.0", "trl==1.18.2", "datasets==4.7.0",
+    "numpy", "pillow", "librosa", "soundfile", "huggingface-hub"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

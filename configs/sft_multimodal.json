@@ -1,0 +1,16 @@
+{
+  "model": "models/LFM3-Omni-2B",
+  "data": "data/multimodal.jsonl",
+  "output": "outputs/sft-multimodal",
+  "seed": 42,
+  "max_steps": 6,
+  "max_length": 1024,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 1,
+  "learning_rate": 0.0002,
+  "warmup_steps": 0,
+  "rank": 16,
+  "alpha": 32,
+  "lora_dropout": 0.05,
+  "adapt_projectors": true
+}

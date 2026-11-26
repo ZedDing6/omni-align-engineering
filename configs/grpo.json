@@ -1,0 +1,20 @@
+{
+  "model": "models/LFM3-Omni-2B",
+  "data": "data/grpo.jsonl",
+  "output": "outputs/grpo",
+  "seed": 42,
+  "max_steps": 1,
+  "max_length": 512,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 1,
+  "learning_rate": 1e-05,
+  "warmup_steps": 0,
+  "rank": 16,
+  "alpha": 32,
+  "lora_dropout": 0.05,
+  "adapt_projectors": false,
+  "group_size": 2,
+  "max_new_tokens": 16,
+  "beta": 0.04,
+  "reward": "exact"
+}

@@ -1,0 +1,65 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "python": "/home/nhy/miniconda3/envs/omni-align-engineering/bin/python",
+      "justMyCode": false,
+      "console": "integratedTerminal",
+      "env": {
+        "HF_HOME": "${workspaceFolder}/.cache/huggingface",
+        "HF_MODULES_CACHE": "${workspaceFolder}/.cache/modules",
+        "PYTHONPATH": "${workspaceFolder}/src",
+        "TOKENIZERS_PARALLELISM": "false"
+      },
+      "name": "官方 Trainer — SFT",
+      "module": "omni_engineering.sft",
+      "args": [
+        "--config",
+        "configs/sft.json"
+      ]
+    },
+    {
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "python": "/home/nhy/miniconda3/envs/omni-align-engineering/bin/python",
+      "justMyCode": false,
+      "console": "integratedTerminal",
+      "env": {
+        "HF_HOME": "${workspaceFolder}/.cache/huggingface",
+        "HF_MODULES_CACHE": "${workspaceFolder}/.cache/modules",
+        "PYTHONPATH": "${workspaceFolder}/src",
+        "TOKENIZERS_PARALLELISM": "false"
+      },
+      "name": "官方 Trainer — 多模态 SFT",
+      "module": "omni_engineering.sft",
+      "args": [
+        "--config",
+        "configs/sft_multimodal.json"
+      ]
+    },
+    {
+      "type": "debugpy",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "python": "/home/nhy/miniconda3/envs/omni-align-engineering/bin/python",
+      "justMyCode": false,
+      "console": "integratedTerminal",
+      "env": {
+        "HF_HOME": "${workspaceFolder}/.cache/huggingface",
+        "HF_MODULES_CACHE": "${workspaceFolder}/.cache/modules",
+        "PYTHONPATH": "${workspaceFolder}/src",
+        "TOKENIZERS_PARALLELISM": "false"
+      },
+      "name": "TRL — 文本 GRPO",
+      "module": "omni_engineering.grpo",
+      "args": [
+        "--config",
+        "configs/grpo_smoke.json"
+      ]
+    }
+  ]
+}
